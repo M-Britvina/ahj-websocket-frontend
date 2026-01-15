@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif
+}
+
+#root {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  min-width: 400px;
+  padding: 40px;
+}
+
+.btn {
+  font-size: 16px;
+  border:1px solid black;
+  border-radius: 10px;
+  background-color: white;
+  min-width: 30px;
+  height: 30px;
+  margin: 10px;
+}
+
+.register-form {
+    position: fixed;
+    z-index: 9999;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    min-width: 300px;
+    max-width: 500px;
+}
+
+.register-form-header {
+    display: flex;
+    margin: 10px;
+    justify-content: center;
+}
+
+.register-form-name {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 0 10px 0 10px;
+    font-size: 16px;
+}
+
+.register-form-message {
+  color: red;
+  margin: 0 10px 0 10px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+}
+
+.register-btn {
+    padding: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  min-width: 100px;
+  width: 30%;
+  padding: 10px;
+  border: 1px solid black;
+  border-right: none;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  margin-top: 20px;
+}
+
+.user-item {
+  display:flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.user-name {
+  white-space: nowrap;
+}
+
+.user-icon {
+  min-width: 30px;
+  height: 30px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+.chat {
+  width: 70%;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: end;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 15px;
+}
+
+.message-list {
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.message-header {
+  color: gray;
+  font-size: 12px;
+}
+
+.message-text {
+
+}
+
+.message-form {
+  display: flex;
+  justify-content: center;
+}
+
+.message-input {
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.my-name {
+  color:red;
+}
+
+.my-message-item {
+  text-align: right;
+  margin-right: 20px;
+}
+
+.my-message-header {
+  color:red;
+}
