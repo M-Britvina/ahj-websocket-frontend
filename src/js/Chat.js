@@ -37,7 +37,9 @@ export default class Chat {
         this.registerForm.closeForm();
         this.userList = new UserList(this.container, this.currentUser);
         this.container.append(this.createChat());
-        this.websocket = new WebSocket("wss://ahj-websocket-backend.onrender.com/ws");
+        this.websocket = new WebSocket(
+          "wss://ahj-websocket-backend.onrender.com/ws"
+        );
         this.subscribeOnEvents();
       } else {
         this.container.querySelector(".register-form-message").innerText =
